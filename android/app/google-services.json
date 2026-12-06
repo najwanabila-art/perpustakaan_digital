@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "596255192785",
+    "firebase_url": "https://p17realtime-42cb4-default-rtdb.firebaseio.com",
+    "project_id": "p17realtime-42cb4",
+    "storage_bucket": "p17realtime-42cb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596255192785:android:b9d8abcf8cca50c0a377f0",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_widget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoiEkT1UYtFklCBYx3-C0DAZyWxbgi9EQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
